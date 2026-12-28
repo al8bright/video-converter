@@ -104,7 +104,7 @@ python scripts\check_structure.py
 powershell -ExecutionPolicy Bypass -File scripts\build_app.ps1
 ```
 
-1. 정해 둔 FFmpeg 빌드(gyan.dev 8.1 essentials: NVENC, CUDA 디코더, libx264 포함)를 한 번 내려받아
+1. 정해 둔 FFmpeg 빌드(gyan.dev 9.1 essentials: NVENC, CUDA 디코더, libx264 포함)를 한 번 내려받아
    SHA-256을 확인하고 `backend\.tools`에 둡니다. 빌드하는 PC에 깔린 FFmpeg는 쓰지 않습니다(이 빌드로 시험했으므로).
 2. 백엔드를 PyInstaller로 묶고 옆에 `ffmpeg.exe` · `ffprobe.exe`와 라이선스를 넣은 뒤,
    `videoconverter-backend.exe doctor --bundled`로 FFmpeg · ffprobe · NVENC · libx264가 다 있는지 확인합니다.

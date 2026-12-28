@@ -14,7 +14,7 @@ Full license texts are installed in `backend\licenses\` next to the app.
 
 | 구성 요소 | 라이선스 | 소스 |
 | :--- | :--- | :--- |
-| **FFmpeg** (`ffmpeg.exe`, `ffprobe.exe`, gyan.dev 8.1 essentials Windows 빌드) | **GPL-3.0-or-later** (`--enable-gpl --enable-version3` 빌드, libx264 포함) | https://ffmpeg.org · 빌드에 쓴 정확한 소스 커밋은 설치 폴더의 `backend\licenses\FFmpeg-README.txt` 에 적혀 있습니다 · 빌드 정보 https://www.gyan.dev/ffmpeg/builds/ · 받은 곳 https://github.com/GyanD/codexffmpeg/releases/tag/8.1 |
+| **FFmpeg** (`ffmpeg.exe`, `ffprobe.exe`, gyan.dev 9.1 essentials Windows 빌드) | **GPL-3.0-or-later** (`--enable-gpl --enable-version3` 빌드, libx264 포함) | https://ffmpeg.org · 빌드에 쓴 정확한 소스 커밋은 설치 폴더의 `backend\licenses\FFmpeg-README.txt` 에 적혀 있습니다 · 빌드 정보 https://www.gyan.dev/ffmpeg/builds/ · 받은 곳 https://github.com/GyanD/codexffmpeg/releases/tag/9.1 |
 
 FFmpeg 는 GPL 로 배포됩니다. 설치 파일과 함께 받은 FFmpeg 의 해당 소스 코드는 위 주소에서 받을 수 있으며,
 요청하시면 이 저장소의 이슈로 같은 버전의 소스를 안내해 드립니다.

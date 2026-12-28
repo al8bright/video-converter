@@ -8,9 +8,8 @@
   The installer holds the app, the Python backend, ffmpeg.exe and ffprobe.exe, so conversion works on
   machines without FFmpeg.
 
-  FFmpeg is one pinned build (gyan.dev "essentials", which has NVENC, the CUDA decoders and libx264),
-  not whatever happens to be on this PC: the conversion was tested with that build. It is downloaded
-  once from GyanD's GitHub release, checked against the SHA-256 below and cached in backend\.tools.
+  The installer uses the pinned gyan.dev essentials build shared by Audio Converter and
+  Video Converter. Download it from GyanD, verify its SHA-256 and cache it in backend\.tools.
   To move to a newer build, change $FFmpegVersion and $FFmpegSha256 together and test a conversion.
 
   The licenses of everything shipped (app MIT, FFmpeg GPL with its source pointer, Python packages,
@@ -22,8 +21,8 @@
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $PSScriptRoot
 
-$FFmpegVersion = "8.1"
-$FFmpegSha256 = "8748283d821613d930b0e7be685aaa9df4ca6f0ad4d0c42fd02622b3623463c6"
+$FFmpegVersion = "9.1"
+$FFmpegSha256 = "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd"
 
 # Returns the unpacked build folder (bin\ffmpeg.exe, bin\ffprobe.exe, LICENSE, README.txt)
 function Get-FFmpeg {
